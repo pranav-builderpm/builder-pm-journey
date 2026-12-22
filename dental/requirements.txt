@@ -1,0 +1,2 @@
+ultralytics==8.4.253
+chromadb==1.5.9
