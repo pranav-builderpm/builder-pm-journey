@@ -8,9 +8,9 @@ Cavity data only. A practice baseline, not a diagnostic tool.
 |---|---|---|
 | `manifest.csv` | Which split and photo group each image is in | yes |
 | `chunks.csv` | One row per chunk: id, kind, split, label, image, crop box | yes |
-| `dataset/` | Re-split images and YOLO labels | no |
-| `vector_db/` | Chroma database, HNSW index, cosine distance | no |
-| `model/detector.pt` | Trained YOLOv8n cavity detector | no |
+| `dataset/` | Re-split images and YOLO labels | yes |
+| `vector_db/` | Chroma database, HNSW index, cosine distance | yes |
+| `model/detector.pt` | Trained YOLOv8n cavity detector | yes |
 
 Chunks: each whole photo (418) and each labelled tooth with a little context.
 Embeddings: 512 numbers per chunk from an ImageNet classifier (`yolo11m-cls`).

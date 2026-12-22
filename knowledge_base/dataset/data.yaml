@@ -1,0 +1,4 @@
+train: images/train
+val: images/valid
+test: images/test
+names: ['cavity', 'normal']

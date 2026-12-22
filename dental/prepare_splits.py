@@ -80,7 +80,7 @@ def main(source):
             stats[split]["images"] += 1
             rows.append((image.name, split, old_split, group_id))
     (DATASET / "data.yaml").write_text(
-        f"path: {DATASET.resolve()}\ntrain: images/train\nval: images/valid\n"
+        f"train: images/train\nval: images/valid\n"
         f"test: images/test\nnames: {CLASSES}\n")
     with open(KB / "manifest.csv", "w", newline="") as f:
         writer = csv.writer(f)
